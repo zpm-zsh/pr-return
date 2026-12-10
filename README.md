@@ -8,6 +8,15 @@ This plugin will create a global variable that can be displayed in prompts.
 PROMPT='$pr_return ...REST OF PROMPT'
 ```
 
+## Settings
+
+Set these before the prompt is drawn; they are read on every prompt.
+
+| Variable | Default | Description |
+|---|---|---|
+| `PR_RETURN_SUCCESS_SYMBOL` | `✓` | Symbol after a successful command |
+| `PR_RETURN_ERROR_SYMBOL` | `✗` | Symbol after a failed command |
+
 ## Prerequisites
 
 #### This plugin depends on [zsh-colors](https://github.com/zpm-zsh/colors) and [zsh-figures](https://github.com/zpm-zsh/figures).
