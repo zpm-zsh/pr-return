@@ -16,9 +16,9 @@ function _pr_return() {
   local RETVAL=$?
 
   if [[ $RETVAL == 0 ]]; then
-    pr_return=" %{${c[green]}${c[bold]}%}$PR_RETURN_SUCCESS_SYMBOL%{${c[reset]}%}"
+    pr_return=" %{${c[green]}${c[bold]}%}${PR_RETURN_SUCCESS_SYMBOL//\%/%%}%{${c[reset]}%}"
   else
-    pr_return=" %{${c[red]}${c[bold]}%}$PR_RETURN_ERROR_SYMBOL%{${c[reset]}%}"
+    pr_return=" %{${c[red]}${c[bold]}%}${PR_RETURN_ERROR_SYMBOL//\%/%%}%{${c[reset]}%}"
   fi
 }
 

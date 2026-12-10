@@ -18,4 +18,10 @@ PR_RETURN_SUCCESS_SYMBOL='OK'
 run_hooks 0
 assert_eq ' OK' "$(plain "$pr_return")" 'PR_RETURN_SUCCESS_SYMBOL set after load'
 
+PR_RETURN_ERROR_SYMBOL='%'
+PR_RETURN_SUCCESS_SYMBOL='%'
+run_hooks 1
+assert_match '%' "$(plain "$pr_return")" 'a literal % in the symbol is shown'
+assert_eq 0 "$(plain "$pr_return" | grep -c '%{')" 'a literal % does not open a prompt escape'
+
 harness_finish
