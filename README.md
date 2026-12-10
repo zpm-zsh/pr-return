@@ -8,8 +8,6 @@ This plugin will create a global variable that can be displayed in prompts.
 PROMPT='$pr_return ...REST OF PROMPT'
 ```
 
-This plugin is made to be fast. It runs in the background and updates information only when needed.
-
 ## Prerequisites
 
 #### This plugin depends on [zsh-colors](https://github.com/zpm-zsh/colors) and [zsh-figures](https://github.com/zpm-zsh/figures).
