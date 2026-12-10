@@ -29,7 +29,7 @@
       "description": "The last command exited with status 0.",
       "sample": [
         {
-          "text": " {PR_RETURN_SUCCESS_SYMBOL}",
+          "text": "{PR_RETURN_SUCCESS_SYMBOL}",
           "style": [
             "green",
             "bold"
@@ -42,7 +42,7 @@
       "description": "The last command exited with a non-zero status.",
       "sample": [
         {
-          "text": " {PR_RETURN_ERROR_SYMBOL}",
+          "text": "{PR_RETURN_ERROR_SYMBOL}",
           "style": [
             "red",
             "bold"
