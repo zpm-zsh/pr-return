@@ -27,6 +27,9 @@
     {
       "id": "success",
       "description": "The last command exited with status 0.",
+      "when": {
+        "exit": "ok"
+      },
       "sample": [
         {
           "text": "{PR_RETURN_SUCCESS_SYMBOL}",
@@ -40,6 +43,9 @@
     {
       "id": "error",
       "description": "The last command exited with a non-zero status.",
+      "when": {
+        "exit": "error"
+      },
       "sample": [
         {
           "text": "{PR_RETURN_ERROR_SYMBOL}",
